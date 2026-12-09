@@ -5,6 +5,6 @@ class Main{
       rev = rev * 10 + n % 10;
       n = n/10;
     }
-    system.out.println(rev);
+    System.out.println(rev);
   }
 }
